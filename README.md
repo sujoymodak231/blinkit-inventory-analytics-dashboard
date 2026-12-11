@@ -13,11 +13,11 @@ An interactive inventory dashboard I built in Microsoft Excel using PivotTables,
 | Duration | 4 Days |
 | Software | Microsoft Excel (Desktop) |
 | Automation | VBA (macros and UserForm) |
-| Student Name | [Your Name] |
-| AF Code | [Your AF Code] |
-| Trainer Name | [Trainer Name] |
-| Submission Date | [Date] |
-| GitHub Username | [Your GitHub Username] |
+| Student Name | Sujoy Modak |
+| AF Code | AF05383084 |
+| Trainer Name | Sayan Sir |
+| Submission Date | 11.12.2026 |
+| GitHub Username | sujoymodak231 |
 
 ---
 
