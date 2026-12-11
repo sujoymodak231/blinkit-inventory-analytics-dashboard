@@ -207,8 +207,8 @@ blinkit-inventory-analytics-dashboard/
 
 ![Dashboard](Screenshots/dashboard.png)
 ![Pivot Analysis](Screenshots/pivot-analysis.png)
-![Chotu Assistant](Screenshort/chotu-assistant.png.png)
+![Chotu Assistant](Screenshort/chotu-assistant.png)
 
 ---
 
-**Author:** [Your Name] | **GitHub:** [Your Repository Link]
+**Author:** Sujoy Modak
